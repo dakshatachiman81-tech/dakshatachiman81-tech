@@ -25,7 +25,7 @@ I build, automate, and keep things running in the cloud ☁️
 - 📊 Monitor systems and troubleshoot issues
 
 <p align="center">
-  <img src="./assets/devops-girl.gif" width="260" alt="DevOps girl working on a laptop animation" />
+  <img src="./assets/devops-girl.gif" width="220" alt="DevOps girl working on a laptop animation" />
 </p>
 
 <p align="center">
